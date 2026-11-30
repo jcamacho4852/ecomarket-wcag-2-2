@@ -1,0 +1,103 @@
+:root {
+  --bg-page: #ffffff;
+  --bg-surface: #f4f6f8;
+  --text-main: #111111;
+  --text-muted: #333333;
+  --border-color: #cbd5e1;
+  --accent: #0b5ed7;
+  --accent-text: #ffffff;
+  --focus-ring: #ff8800;
+}
+
+[data-theme="dark"] {
+  --bg-page: #000000;
+  --bg-surface: #121212;
+  --text-main: #ffffff;
+  --text-muted: #e2e8f0;
+  --border-color: #444444;
+  --accent: #6ea8fe;
+  --accent-text: #000000;
+  --focus-ring: #ffd60a;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+}
+
+.surface-card,
+.navbar-custom,
+.footer-custom {
+  background-color: var(--bg-surface);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+}
+
+.navbar-custom .nav-link,
+.navbar-custom .navbar-brand {
+  color: var(--text-main);
+}
+
+.navbar-custom .nav-link.active {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.text-secondary-custom {
+  color: var(--text-muted);
+}
+
+/* Indicador de foco claro para navegación por teclado (WCAG 2.2) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--focus-ring) !important;
+  outline-offset: 3px !important;
+}
+
+/* Enlace saltar al contenido */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 10px;
+  background: var(--accent);
+  color: var(--accent-text);
+  padding: 10px 16px;
+  z-index: 1050;
+  font-weight: 700;
+  border-radius: 6px;
+}
+
+.skip-link:focus {
+  top: 10px;
+}
+
+.btn-primary-custom {
+  background-color: var(--accent);
+  color: var(--accent-text);
+  border: 2px solid var(--accent);
+  font-weight: 600;
+}
+
+.btn-primary-custom:hover {
+  opacity: 0.9;
+  color: var(--accent-text);
+}
+
+.form-control,
+.form-select {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  border: 2px solid var(--border-color);
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+}
